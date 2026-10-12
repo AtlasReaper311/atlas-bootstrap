@@ -9,7 +9,7 @@ services:
       - "3000:8080"
     volumes:
       - ${ATLAS_OPENWEBUI_DATA:-/home/atlas/openwebui-core-data}:/app/backend/data
-      - ${ATLAS_OPENWEBUI_THEME:-/mnt/l/Atlas-Systems/openwebui-theme/atlas-custom.css}:/app/build/static/custom.css:ro
+      - ${ATLAS_OPENWEBUI_THEME:-/mnt/l/Atlas Systems/openwebui-theme/atlas-custom.css}:/app/build/static/custom.css:ro
     extra_hosts:
       - "host.docker.internal:host-gateway"
     healthcheck:
